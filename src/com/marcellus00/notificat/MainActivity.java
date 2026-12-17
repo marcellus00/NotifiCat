@@ -1,4 +1,4 @@
-package local.notificationmanager;
+package com.marcellus00.notificat;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -60,7 +60,7 @@ public final class MainActivity extends Activity {
 
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private final Shizuku.UserServiceArgs serviceArgs = new Shizuku.UserServiceArgs(
-            new ComponentName("local.notificationmanager", ChannelService.class.getName()))
+            new ComponentName("com.marcellus00.notificat", ChannelService.class.getName()))
             .processNameSuffix("channels").daemon(false).version(1);
     private IBinder service;
     private boolean binding;

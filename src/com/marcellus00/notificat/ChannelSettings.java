@@ -1,4 +1,4 @@
-package local.notificationmanager;
+package com.marcellus00.notificat;
 
 import static android.app.NotificationManager.IMPORTANCE_DEFAULT;
 import static android.app.NotificationManager.IMPORTANCE_HIGH;

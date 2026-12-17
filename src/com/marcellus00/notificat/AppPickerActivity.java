@@ -1,4 +1,4 @@
-package local.notificationmanager;
+package com.marcellus00.notificat;
 
 import android.app.Activity;
 import android.content.Intent;

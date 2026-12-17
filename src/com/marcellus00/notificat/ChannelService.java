@@ -1,4 +1,4 @@
-package local.notificationmanager;
+package com.marcellus00.notificat;
 
 import android.app.NotificationChannel;
 import android.os.Binder;
@@ -10,7 +10,7 @@ import java.lang.reflect.Method;
 import java.util.List;
 
 public final class ChannelService extends Binder {
-    static final String DESCRIPTOR = "local.notificationmanager.ChannelService";
+    static final String DESCRIPTOR = ChannelService.class.getName();
     static final int LIST = FIRST_CALL_TRANSACTION;
     static final int UPDATE = FIRST_CALL_TRANSACTION + 1;
     private static final int DESTROY = 16777115;

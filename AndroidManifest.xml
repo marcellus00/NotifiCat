@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="local.notificationmanager" android:versionCode="13" android:versionName="1.12">
+    package="com.marcellus00.notificat" android:versionCode="14" android:versionName="1.13">
     <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="30" />
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
@@ -8,7 +8,7 @@
         android:theme="@style/NotificationTheme">
         <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true" />
         <provider android:name="rikka.shizuku.ShizukuProvider"
-            android:authorities="local.notificationmanager.shizuku"
+            android:authorities="com.marcellus00.notificat.shizuku"
             android:enabled="true" android:exported="true" android:multiprocess="false"
             android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
         <activity android:name=".AppPickerActivity" android:exported="false"

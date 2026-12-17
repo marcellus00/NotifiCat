@@ -30,6 +30,8 @@ $jars = foreach ($module in 'api', 'provider', 'aidl', 'shared') {
 }
 
 New-Item -ItemType Directory -Force build/classes, build/generated | Out-Null
+Get-ChildItem build/classes, build/generated -Recurse -File -Include '*.class', 'R.java' |
+    ForEach-Object { Remove-Item -LiteralPath $_.FullName }
 Invoke-Checked "$BuildTools/aapt2.exe" @('compile', '--dir', 'res', '-o', 'build/resources.zip')
 Invoke-Checked "$BuildTools/aapt2.exe" @('link', '-I', $AndroidJar, '--manifest',
     'AndroidManifest.xml', '--java', 'build/generated', '-o', 'build/unsigned.apk', 'build/resources.zip')
