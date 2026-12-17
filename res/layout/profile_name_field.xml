@@ -1,0 +1,9 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <EditText android:id="@+id/profile_name" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minHeight="52dp" android:paddingHorizontal="16dp"
+        android:background="@drawable/control_field"
+        android:hint="Profile name" android:inputType="text" android:singleLine="true"
+        android:imeOptions="actionDone" android:textSize="16sp" />
+</FrameLayout>

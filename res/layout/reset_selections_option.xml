@@ -1,0 +1,8 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:paddingHorizontal="20dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <CheckBox android:id="@+id/reset_do_not_ask"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="48dp" android:text="Don't show again"
+        android:textSize="15sp" />
+</FrameLayout>

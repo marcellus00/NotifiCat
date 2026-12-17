@@ -1,0 +1,19 @@
+<resources>
+    <style name="NotificationTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/control_accent</item>
+        <item name="android:alertDialogTheme">@style/NotificationDialog</item>
+        <item name="android:statusBarColor">#F7F9FD</item>
+        <item name="android:navigationBarColor">#F7F9FD</item>
+        <item name="android:windowBackground">#F7F9FD</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="NotificationDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/control_accent</item>
+        <item name="android:colorBackgroundFloating">@color/dialog_surface</item>
+        <item name="android:windowBackground">@drawable/control_dialog_window</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/ControlDialogPrimary</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/ControlDialogAction</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/ControlDialogAction</item>
+    </style>
+</resources>

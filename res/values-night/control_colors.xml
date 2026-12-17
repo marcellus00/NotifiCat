@@ -1,0 +1,10 @@
+<resources>
+    <color name="control_accent">#A8C8FA</color>
+    <color name="control_on_accent">#0B2A50</color>
+    <color name="control_ripple">#33A8C8FA</color>
+    <color name="control_accent_ripple">#330B2A50</color>
+    <color name="control_disabled">#293444</color>
+    <color name="control_disabled_text">#9AAABE</color>
+    <color name="dialog_surface">#202936</color>
+    <color name="settings_popup_outline">#687C99</color>
+</resources>

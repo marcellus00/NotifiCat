@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="10dp" android:paddingRight="10dp" android:paddingBottom="14dp">
+    <item android:drawable="@drawable/control_dialog" />
+</layer-list>
